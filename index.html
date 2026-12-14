@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FlowFix — Plumbers who show up</title>
+  <meta name="description" content="FlowFix is a demo plumber brand. One tap, a plumber on the way.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Demo banner -->
+  <div class="demo-banner">DEMO SITE — no real jobs are sent</div>
+
+  <!-- Chris Miller style menu -->
+  <header class="menu">
+    <a class="menu-logo" href="#top">FlowFix</a>
+    <nav class="menu-links">
+      <a href="#services">Services</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#areas">Areas</a>
+      <a class="menu-cta" href="#report">Report a problem</a>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <!-- HERO: underwater bathroom, caustic light -->
+    <section class="hero" id="hero">
+      <div class="water" aria-hidden="true">
+        <div class="caustic c1"></div>
+        <div class="caustic c2"></div>
+        <div class="caustic c3"></div>
+        <div class="bubbles" id="bubbles"></div>
+        <div class="hero-depth"></div>
+      </div>
+
+      <div class="hero-inner">
+        <h1 class="hero-title">Something leaking?<br>We dive in.</h1>
+        <p class="hero-sub">Tell us what is broken. A local plumber gets it.</p>
+
+        <!-- Glass card -->
+        <form class="glass-card" id="report" autocomplete="off" novalidate>
+          <h2 class="card-title">What needs fixing?</h2>
+
+          <div class="chips" role="group" aria-label="Pick a problem">
+            <button type="button" class="chip" data-chip="Leak">Leak</button>
+            <button type="button" class="chip" data-chip="Boiler">Boiler</button>
+            <button type="button" class="chip" data-chip="Bathroom">Bathroom</button>
+            <button type="button" class="chip" data-chip="Radiator">Radiator</button>
+            <button type="button" class="chip" data-chip="Blockage">Blockage</button>
+          </div>
+
+          <label class="field">
+            <span>Your name</span>
+            <input type="text" name="name" placeholder="Sam Rivers" required>
+          </label>
+
+          <label class="field">
+            <span>Phone</span>
+            <input type="tel" name="phone" placeholder="07700 900000" required>
+          </label>
+
+          <label class="field">
+            <span>What's it doing?</span>
+            <textarea name="desc" rows="3" placeholder="Dripping under the sink since Tuesday"></textarea>
+          </label>
+
+          <button type="submit" class="send-btn">Send it to a plumber</button>
+          <p class="demo-note">Demo form. Nothing is stored or sent.</p>
+        </form>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section services" id="services">
+      <h2>What we fix</h2>
+      <div class="grid">
+        <article class="card"><h3>Leaks</h3><p>Burst pipes, dripping taps, mystery damp. Found fast, fixed right.</p></article>
+        <article class="card"><h3>Boilers</h3><p>No hot water? We repair and service all main brands.</p></article>
+        <article class="card"><h3>Bathrooms</h3><p>Full refits, new suites, resealing and regrouting.</p></article>
+        <article class="card"><h3>Radiators</h3><p>Cold spots, banging, bleeding and balancing.</p></article>
+        <article class="card"><h3>Blockages</h3><p>Blocked sinks, toilets and drains. Cleared without the mess.</p></article>
+        <article class="card"><h3>Emergency</h3><p>24/7 call out for the jobs that cannot wait.</p></article>
+      </div>
+    </section>
+
+    <!-- REVIEWS -->
+    <section class="section reviews" id="reviews">
+      <h2>Word of mouth</h2>
+      <div class="grid">
+        <blockquote class="card"><p>"Turned up in twenty minutes. Fixed the leak and left the place cleaner than they found it."</p><cite>— Priya, Leeds</cite></blockquote>
+        <blockquote class="card"><p>"Boiler dead on a Sunday. FlowFix had it running by lunch."</p><cite>— Dan, Sheffield</cite></blockquote>
+        <blockquote class="card"><p>"Honest price, no waffle. New bathroom suite fitted in a week."</p><cite>— Mo, Manchester</cite></blockquote>
+      </div>
+    </section>
+
+    <!-- AREAS -->
+    <section class="section areas" id="areas">
+      <h2>Where we work</h2>
+      <p class="areas-list">Leeds · Sheffield · Manchester · Bradford · York · Wakefield · Huddersfield · Doncaster</p>
+    </section>
+
+    <footer class="footer">
+      <p>FlowFix is a fictional demo brand made for a portfolio piece. Not a real company.</p>
+    </footer>
+
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
